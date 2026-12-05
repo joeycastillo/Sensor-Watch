@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "2c7aa6b0-2daf-4d5a-94e1-258e91440b41")
+		(uuid "6805f017-1b27-402f-93ca-923e8d09ffce")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18,7 +18,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fe287220-d881-487f-9ee4-e30b84906d15")
+		(uuid "2e0032a9-c905-45cb-81a9-8375000873c4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0704ac6f-355d-44d4-9d0f-68c570021b8d")
+		(uuid "eccbfc56-0969-42f8-82fc-6d76ebf23be3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5685e968-6dc1-472f-acd5-fda0b3f4334e")
+		(uuid "8e8fa9d5-32d8-4784-939d-1f58b95be295")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,7 +51,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "ae28c259-23b5-4ae3-97f9-5ba6ac202b1b")
+		(uuid "42f4ac25-3842-4ba8-b6ae-77f9ab65bbcd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -66,18 +66,7 @@
 		(drill 4.22)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ae96ab42-8a3b-4f16-85f7-3e98dbbb87a9")
+		(uuid "5d9dbe5b-b402-4214-93f2-ea4faaac391c")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/SMTSO-M3-1.5ET.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

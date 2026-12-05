@@ -1,6 +1,6 @@
 (kicad_sch
 	(version 20260306)
-	(generator "eeschema")
+	(generator "testjigulator")
 	(generator_version "10.0")
 	(uuid "642069bb-ec5f-5277-a235-a32f8f873efa")
 	(paper "A4")
@@ -392,202 +392,91 @@
 		)
 		(uuid "e68e2b27-5f56-5ea9-8686-d41a12cc83e4")
 	)
-	(no_connect
-		(at 78.74 124.46)
-		(uuid "66471b1c-17d7-54f5-8e09-0ad892a909a1")
-	)
-	(no_connect
-		(at 93.98 124.46)
-		(uuid "e96b3216-ebf9-5c07-8af7-bf7783c30def")
-	)
-	(no_connect
-		(at 63.5 124.46)
-		(uuid "ee0405ce-7d33-5033-98d5-dee520ca9c97")
-	)
-	(no_connect
-		(at 109.22 124.46)
-		(uuid "f5a1aed9-ddb8-594a-90d8-623500325797")
-	)
-	(global_label "SWDIO"
-		(shape passive)
-		(at 76.2 38.1 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0f16e20d-d879-5aac-87e8-eec1a7eb4948")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 38.1 0)
-			(hide yes)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41f87a16-2ce6-5531-9dd2-61fa316db43b")
+		(property "Reference" "J15"
+			(at 66.04 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-	)
-	(global_label "A4{slash}D1{slash}MISO"
-		(shape passive)
-		(at 76.2 68.58 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1428de4f-a18b-5f6a-9bfe-8a6cfb90214b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 68.58 0)
-			(hide yes)
+		(property "Value" "TP1/VLCD"
+			(at 63.5 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "A1_SCK"
-		(shape passive)
-		(at 76.2 76.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2a26e36c-a662-5932-b3f8-72562c7e65c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 76.2 0)
-			(hide yes)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "MODE"
-		(shape passive)
-		(at 58.42 91.44 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2b063e09-5dec-52d3-a9cc-90c66b34de93")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 91.44 0)
-			(hide yes)
+		(property "Datasheet" ""
+			(at 63.5 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "SWCLK"
-		(shape passive)
-		(at 58.42 60.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2b4282b1-d034-5e7e-862b-943739c0aa6a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 60.96 0)
-			(hide yes)
+		(property "Description" ""
+			(at 63.5 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "SWDIO"
-		(shape passive)
-		(at 58.42 38.1 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2dfdc151-d5d1-5fc4-a2d2-bbad02fa3d55")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 38.1 0)
-			(hide yes)
+		(property "Jig" "header"
+			(at 63.5 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "MODE"
-		(shape passive)
-		(at 76.2 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
+		(pin "1"
+			(uuid "c23fd95b-bd64-5d6f-9370-b9402bf11497")
 		)
-		(uuid "3125a3d7-ef86-57a8-af6e-892e273693c1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "ALARM"
-		(shape passive)
-		(at 58.42 99.06 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3aabc271-4930-5d30-bd4a-0b02661243cb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J15")
+					(unit 1)
 				)
 			)
 		)
@@ -605,9 +494,9 @@
 		(uuid "484a22eb-5af9-5833-83d3-6d70ea00664a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 58.42 30.48 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -615,117 +504,102 @@
 			)
 		)
 	)
-	(global_label "ALARM"
-		(shape passive)
-		(at 76.2 99.06 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4ebe6a73-d176-517b-8ae2-e2f327d3ddf6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 99.06 0)
-			(hide yes)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "744adb9e-dc55-5523-aa18-1dc6d46d0fb1")
+		(property "Reference" "TP1"
+			(at 78.105 27.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-	)
-	(global_label "LIGHT"
-		(shape passive)
-		(at 58.42 83.82 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5dab9cc1-e5fc-544d-b867-cc02b0f120c8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 83.82 0)
-			(hide yes)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "A4{slash}D1{slash}MISO"
-		(shape passive)
-		(at 58.42 68.58 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "687dbb26-98ad-5ffb-a6ee-dc1756723cc1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 68.58 0)
-			(hide yes)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "LIGHT"
-		(shape passive)
-		(at 76.2 83.82 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6a380635-fc6d-5a88-a469-3ecc8f39a1d6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 83.82 0)
-			(hide yes)
+		(property "Datasheet" ""
+			(at 76.2 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-	)
-	(global_label "~{RESET}"
-		(shape passive)
-		(at 58.42 106.68 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7fca507a-3e4c-5cb7-8da3-072447e23e9f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 106.68 0)
-			(hide yes)
+		(property "Description" ""
+			(at 76.2 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 76.2 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e40d7e2-bf95-5510-81da-a019cc944225")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP1")
+					(unit 1)
 				)
 			)
 		)
@@ -743,9 +617,9 @@
 		(uuid "8307f949-87a0-5c7d-bad3-42fccc61eb1c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 76.2 30.48 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -753,9 +627,98 @@
 			)
 		)
 	)
-	(global_label "VCC"
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b886cb8-7092-5569-9407-ae082b9b0b8e")
+		(property "Reference" "J16"
+			(at 66.04 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP2/SWDIO"
+			(at 63.5 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 63.5 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7777773-f1fe-50ab-8a7e-189426cc4fb5")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "SWDIO"
 		(shape passive)
-		(at 58.42 53.34 180)
+		(at 58.42 38.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -763,15 +726,227 @@
 			)
 			(justify right)
 		)
-		(uuid "85562b55-49b7-51e6-bc7c-98208ad8632c")
+		(uuid "2dfdc151-d5d1-5fc4-a2d2-bbad02fa3d55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 53.34 0)
+			(at 58.42 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb8cc833-1136-5a5c-9ca1-3028cc6dbdae")
+		(property "Reference" "TP2"
+			(at 78.105 34.798 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70b373b9-f3e2-5cd8-8836-3f103d877822")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "SWDIO"
+		(shape passive)
+		(at 76.2 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f16e20d-d879-5aac-87e8-eec1a7eb4948")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8dbc7120-63c3-521b-b2bb-86a58389d24e")
+		(property "Reference" "J17"
+			(at 66.04 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP3/GND"
+			(at 63.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 63.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d51df64a-1ef8-5481-9f79-a1e149c5d7ba")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J17")
+					(unit 1)
 				)
 			)
 		)
@@ -789,12 +964,101 @@
 		(uuid "9e3219f9-e0ff-55d1-9c42-a1d70030a1b2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 58.42 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 93.98 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "137f6376-f7ff-5804-a779-668058c47c5f")
+		(property "Reference" "J27"
+			(at 96.52 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 93.98 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 93.98 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6bcf283-8a6c-5cff-a4cd-10f020271d29")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J27")
+					(unit 1)
 				)
 			)
 		)
@@ -812,9 +1076,9 @@
 		(uuid "b3dea6cb-6b76-5870-b23d-103cad1c95c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 88.9 45.72 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -822,48 +1086,102 @@
 			)
 		)
 	)
-	(global_label "~{RESET}"
-		(shape passive)
-		(at 76.2 106.68 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bacd4791-fdc7-5bf3-8a86-6882e0cb070e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 106.68 0)
-			(hide yes)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 106.68 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d07bf338-52f6-57b0-b8a8-3811d01f1f7c")
+		(property "Reference" "TP3"
+			(at 108.585 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-	)
-	(global_label "A1_SCK"
-		(shape passive)
-		(at 58.42 76.2 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cfe4138f-696b-5e69-8bb9-71c63ca57d27")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 76.2 0)
-			(hide yes)
+		(property "Value" "YZP0265-12060-01"
+			(at 106.68 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 106.68 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 106.68 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 106.68 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ff70f22-5c30-5dc2-8ad9-87e92d6ec5f8")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP3")
+					(unit 1)
 				)
 			)
 		)
@@ -881,12 +1199,224 @@
 		(uuid "d043cb79-1ff8-55ed-9938-92102e8aa2c5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 106.68 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee46e154-00a3-5c32-9295-54a83bbf08a0")
+		(property "Reference" "J18"
+			(at 66.04 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP4/VCC"
+			(at 63.5 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 63.5 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d24fbb7-f467-5e7d-b4c6-086871e7c684")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "VCC"
+		(shape passive)
+		(at 58.42 53.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "85562b55-49b7-51e6-bc7c-98208ad8632c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1985142a-ecf7-57df-9be0-3d25e5dd9719")
+		(property "Reference" "TP4"
+			(at 78.105 50.038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 76.2 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89cfdd50-2c12-5aab-ac9c-b120fc0055bc")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP4")
+					(unit 1)
 				)
 			)
 		)
@@ -904,9 +1434,9 @@
 		(uuid "da76cda8-a13e-5a76-a757-470f263928ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 76.2 53.34 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -914,22 +1444,111 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52bfff6a-bb2b-5af2-a5a6-5cb7e8feb76b")
+		(property "Reference" "J19"
+			(at 66.04 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP5/SWCLK"
+			(at 63.5 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 63.5 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6311522b-32a4-556b-a786-83b3a8ad1fc3")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(global_label "SWCLK"
 		(shape passive)
-		(at 76.2 60.96 0)
+		(at 58.42 60.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "f99a9a27-c80e-5361-9b0d-9895edfe4804")
+		(uuid "2b4282b1-d034-5e7e-862b-943739c0aa6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 60.96 0)
-			(hide yes)
+			(at 58.42 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -959,22 +1578,22 @@
 				(justify left)
 			)
 		)
-		(property "Value" "YZ227415084P-01"
+		(property "Value" "YZP0265-12060-01"
 			(at 76.2 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
 			(at 76.2 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -983,9 +1602,9 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -994,20 +1613,20 @@
 		)
 		(property "Description" ""
 			(at 76.2 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "C5157269"
+		(property "LCSC Part" "C5157236"
 			(at 76.2 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1016,9 +1635,9 @@
 		)
 		(property "Jig" "managed"
 			(at 76.2 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1037,180 +1656,25 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "06bf6e0b-3fee-570d-8121-09af8e5e25e5")
-		(property "Reference" "J1"
-			(at 66.04 30.48 0)
+	(global_label "SWCLK"
+		(shape passive)
+		(at 76.2 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f99a9a27-c80e-5361-9b0d-9895edfe4804")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP1/VLCD"
-			(at 63.5 30.48 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "acd4e64e-30ce-55f7-a962-c59b91494412")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "089a3bcb-bda3-5e98-8875-d07662fc91a8")
-		(property "Reference" "J3"
-			(at 66.04 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP3/GND"
-			(at 63.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08091ff3-b96e-5617-bcb4-b6c208c0294a")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J3")
-					(unit 1)
 				)
 			)
 		)
@@ -1225,8 +1689,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "15b88d72-62da-5e2f-bcd8-e9f890b4a0b5")
-		(property "Reference" "J6"
+		(uuid "c6ad1d46-4079-50af-919f-ada05564e128")
+		(property "Reference" "J20"
 			(at 66.04 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1239,9 +1703,9 @@
 		)
 		(property "Value" "TP6/A4{slash}D1{slash}MISO"
 			(at 63.5 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1250,9 +1714,9 @@
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 63.5 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1261,9 +1725,9 @@
 		)
 		(property "Datasheet" ""
 			(at 63.5 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1272,9 +1736,9 @@
 		)
 		(property "Description" ""
 			(at 63.5 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1283,9 +1747,9 @@
 		)
 		(property "Jig" "header"
 			(at 63.5 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1293,291 +1757,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe5c6886-8c9a-597e-98ef-6be8edaa4aa1")
+			(uuid "86759f5f-4a6a-5323-a1c6-c34792354639")
 		)
 		(instances
 			(project "OSO-SWAT-B1-jig"
 				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J6")
+					(reference "J20")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "19850e0f-d2fb-5b1d-a781-b2c8b44fa01d")
-		(property "Reference" "J10"
-			(at 66.04 99.06 0)
+	(global_label "A4{slash}D1{slash}MISO"
+		(shape passive)
+		(at 58.42 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "687dbb26-98ad-5ffb-a6ee-dc1756723cc1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP10/ALARM"
-			(at 63.5 99.06 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "007bf7b9-eca3-5e62-9789-68f3744d78d0")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 76.2 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1985142a-ecf7-57df-9be0-3d25e5dd9719")
-		(property "Reference" "TP4"
-			(at 78.105 50.038 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "YZ227415084P-01"
-			(at 76.2 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 76.2 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5157269"
-			(at 76.2 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 76.2 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89cfdd50-2c12-5aab-ac9c-b120fc0055bc")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2c766f7e-0f6e-5bde-ae1b-477e8c7e86e6")
-		(property "Reference" "J8"
-			(at 66.04 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP8/LIGHT"
-			(at 63.5 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "969f7ccf-23a9-5506-a0dc-8cbea162831c")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J8")
-					(unit 1)
 				)
 			)
 		)
@@ -1604,22 +1813,22 @@
 				(justify left)
 			)
 		)
-		(property "Value" "YZ227415084P-01"
+		(property "Value" "YZP0265-12060-01"
 			(at 76.2 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
 			(at 76.2 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1628,9 +1837,9 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1639,20 +1848,20 @@
 		)
 		(property "Description" ""
 			(at 76.2 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "C5157269"
+		(property "LCSC Part" "C5157236"
 			(at 76.2 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1661,9 +1870,9 @@
 		)
 		(property "Jig" "managed"
 			(at 76.2 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1682,6 +1891,29 @@
 			)
 		)
 	)
+	(global_label "A4{slash}D1{slash}MISO"
+		(shape passive)
+		(at 76.2 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1428de4f-a18b-5f6a-9bfe-8a6cfb90214b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
 		(at 63.5 76.2 0)
@@ -1692,8 +1924,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5398d9f6-d40c-5fe6-bc01-2a39ac2dbb1d")
-		(property "Reference" "J7"
+		(uuid "1c66aa10-3e8e-5b3a-ba59-aa094465755e")
+		(property "Reference" "J21"
 			(at 66.04 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1706,9 +1938,9 @@
 		)
 		(property "Value" "TP7/A1_SCK"
 			(at 63.5 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1717,9 +1949,9 @@
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 63.5 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1728,9 +1960,9 @@
 		)
 		(property "Datasheet" ""
 			(at 63.5 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1739,9 +1971,9 @@
 		)
 		(property "Description" ""
 			(at 63.5 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1750,9 +1982,9 @@
 		)
 		(property "Jig" "header"
 			(at 63.5 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1760,691 +1992,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "7d29107f-b7d2-50bd-82d8-171771ce4a52")
+			(uuid "dba3ae64-ad2b-5abb-ae97-3ecc2d93d691")
 		)
 		(instances
 			(project "OSO-SWAT-B1-jig"
 				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J7")
+					(reference "J21")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 78.74 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "635848d1-67a4-5ff0-8b1d-4594a287265f")
-		(property "Reference" "N2"
-			(at 81.28 120.65 0)
+	(global_label "A1_SCK"
+		(shape passive)
+		(at 58.42 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cfe4138f-696b-5e69-8bb9-71c63ca57d27")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMTSO-M3-1.5ET"
-			(at 78.74 121.92 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "jig:SMTSO-M3-1.5ET"
-			(at 78.74 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.74 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2915632"
-			(at 78.74 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 78.74 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1d9c11d2-61bd-5835-9a83-0d22643ec1ca")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "N2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "64c740c6-7106-5a4b-8482-28305b70ebfa")
-		(property "Reference" "J11"
-			(at 66.04 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP11/~{RESET}"
-			(at 63.5 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "728c9dbf-d195-57c5-8d95-ad1ebe9d3de5")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 93.98 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6a421cc1-3b42-52f1-9b4a-50263bf3286b")
-		(property "Reference" "N3"
-			(at 96.52 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMTSO-M3-1.5ET"
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "jig:SMTSO-M3-1.5ET"
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2915632"
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "038480c9-afe6-56c8-a226-3b00f84b5a1a")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "N3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 76.2 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "744adb9e-dc55-5523-aa18-1dc6d46d0fb1")
-		(property "Reference" "TP1"
-			(at 78.105 27.178 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "YZ227415084P-01"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5157269"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5e40d7e2-bf95-5510-81da-a019cc944225")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 76.2 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74da7a24-7c04-515e-b24c-e5a8d022fb22")
-		(property "Reference" "TP8"
-			(at 78.105 80.518 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "YZ227415084P-01"
-			(at 76.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 76.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5157269"
-			(at 76.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 76.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1cca8cc9-d7c0-5f5a-8cf0-e5df78ffebb1")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "75355adb-9f99-59c0-86c6-6f706ef43e5f")
-		(property "Reference" "J9"
-			(at 66.04 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP9/MODE"
-			(at 63.5 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "00ce3f39-cc72-5eb7-8682-8fcf2c2fb95e")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 76.2 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9517b424-cb6b-5d83-a1b8-b5927341506f")
-		(property "Reference" "TP10"
-			(at 78.105 95.758 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "YZ227415084P-01"
-			(at 76.2 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 76.2 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5157269"
-			(at 76.2 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 76.2 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5f7cf174-a9fa-5a81-ab03-766ef9127b3b")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP10")
-					(unit 1)
 				)
 			)
 		)
@@ -2471,22 +2048,22 @@
 				(justify left)
 			)
 		)
-		(property "Value" "YZ227415084P-01"
+		(property "Value" "YZP0265-12060-01"
 			(at 76.2 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
 			(at 76.2 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2495,9 +2072,9 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2506,20 +2083,20 @@
 		)
 		(property "Description" ""
 			(at 76.2 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "C5157269"
+		(property "LCSC Part" "C5157236"
 			(at 76.2 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2528,9 +2105,9 @@
 		)
 		(property "Jig" "managed"
 			(at 76.2 76.2 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2549,209 +2126,32 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 76.2 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a1e812f-3978-5782-b599-ff2484494ca3")
-		(property "Reference" "TP11"
-			(at 78.105 103.378 0)
+	(global_label "A1_SCK"
+		(shape passive)
+		(at 76.2 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2a26e36c-a662-5932-b3f8-72562c7e65c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "YZ227415084P-01"
-			(at 76.2 106.68 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5157269"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "96229cb7-3836-5400-a339-6385764bb095")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 109.22 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ac0888e-5fa8-5d5e-9686-76e0b1b786a9")
-		(property "Reference" "N4"
-			(at 111.76 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMTSO-M3-1.5ET"
-			(at 109.22 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "jig:SMTSO-M3-1.5ET"
-			(at 109.22 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 109.22 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2915632"
-			(at 109.22 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 109.22 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1cebad5e-cd88-5e7d-a9c6-b26bd087b099")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "N4")
-					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 60.96 0)
+		(at 63.5 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2759,9 +2159,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a3cce090-d854-5a71-970a-0c692b2a8510")
-		(property "Reference" "J5"
-			(at 66.04 60.96 0)
+		(uuid "bda0a9e9-a4dc-5347-b7a1-51782e7bddb0")
+		(property "Reference" "J22"
+			(at 66.04 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2771,11 +2171,11 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TP5/SWCLK"
-			(at 63.5 60.96 0)
-			(hide yes)
+		(property "Value" "TP8/LIGHT"
+			(at 63.5 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2783,10 +2183,10 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 60.96 0)
-			(hide yes)
+			(at 63.5 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2794,10 +2194,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 60.96 0)
-			(hide yes)
+			(at 63.5 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2805,10 +2205,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 60.96 0)
-			(hide yes)
+			(at 63.5 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2816,10 +2216,10 @@
 			)
 		)
 		(property "Jig" "header"
-			(at 63.5 60.96 0)
-			(hide yes)
+			(at 63.5 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2827,198 +2227,43 @@
 			)
 		)
 		(pin "1"
-			(uuid "42437171-0ede-58ae-90f4-82475029d8c6")
+			(uuid "bc391ded-8480-5d9f-a64d-3c14b29307d3")
 		)
 		(instances
 			(project "OSO-SWAT-B1-jig"
 				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J5")
+					(reference "J22")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b7131010-408b-5b58-9693-c71603bb394c")
-		(property "Reference" "J2"
-			(at 66.04 38.1 0)
+	(global_label "LIGHT"
+		(shape passive)
+		(at 58.42 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5dab9cc1-e5fc-544d-b867-cc02b0f120c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP2/SWDIO"
-			(at 63.5 38.1 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f23c3779-1c01-57a3-a8a1-46cf42e0f5fd")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 93.98 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c8068af7-a7f5-5416-bd06-723677ce121e")
-		(property "Reference" "J12"
-			(at 96.52 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 93.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "header"
-			(at 93.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "75d276f9-553b-592c-b13e-643ac9611b97")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J12")
-					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 106.68 45.72 0)
+		(at 76.2 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3026,9 +2271,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d07bf338-52f6-57b0-b8a8-3811d01f1f7c")
-		(property "Reference" "TP3"
-			(at 108.585 42.418 0)
+		(uuid "74da7a24-7c04-515e-b24c-e5a8d022fb22")
+		(property "Reference" "TP8"
+			(at 78.105 80.518 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3038,22 +2283,22 @@
 				(justify left)
 			)
 		)
-		(property "Value" "YZ227415084P-01"
-			(at 106.68 45.72 0)
-			(hide yes)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 106.68 45.72 0)
-			(hide yes)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3061,10 +2306,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 45.72 0)
-			(hide yes)
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3072,21 +2317,21 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 45.72 0)
-			(hide yes)
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "C5157269"
-			(at 106.68 45.72 0)
-			(hide yes)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3094,10 +2339,10 @@
 			)
 		)
 		(property "Jig" "managed"
-			(at 106.68 45.72 0)
-			(hide yes)
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3105,120 +2350,43 @@
 			)
 		)
 		(pin "1"
-			(uuid "2ff70f22-5c30-5dc2-8ad9-87e92d6ec5f8")
+			(uuid "1cca8cc9-d7c0-5f5a-8cf0-e5df78ffebb1")
 		)
 		(instances
 			(project "OSO-SWAT-B1-jig"
 				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP3")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 63.5 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d83f72ad-b1af-5ff8-aaea-eb8e767ad6b2")
-		(property "Reference" "N1"
-			(at 66.04 120.65 0)
+	(global_label "LIGHT"
+		(shape passive)
+		(at 76.2 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a380635-fc6d-5a88-a469-3ecc8f39a1d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMTSO-M3-1.5ET"
-			(at 63.5 121.92 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "jig:SMTSO-M3-1.5ET"
-			(at 63.5 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2915632"
-			(at 63.5 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 63.5 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02e729e8-561a-515a-846d-2b267e9fd708")
-		)
-		(instances
-			(project "OSO-SWAT-B1-jig"
-				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "N1")
-					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 63.5 53.34 0)
+		(at 63.5 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3226,9 +2394,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ee38e49e-0255-5dfb-92ee-8ada2d13fb2f")
-		(property "Reference" "J4"
-			(at 66.04 53.34 0)
+		(uuid "12f7af23-be59-57bb-85ae-38c29fa60705")
+		(property "Reference" "J23"
+			(at 66.04 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3238,11 +2406,11 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TP4/VCC"
-			(at 63.5 53.34 0)
-			(hide yes)
+		(property "Value" "TP9/MODE"
+			(at 63.5 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3250,10 +2418,10 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 53.34 0)
-			(hide yes)
+			(at 63.5 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3261,10 +2429,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 53.34 0)
-			(hide yes)
+			(at 63.5 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3272,10 +2440,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 53.34 0)
-			(hide yes)
+			(at 63.5 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3283,10 +2451,10 @@
 			)
 		)
 		(property "Jig" "header"
-			(at 63.5 53.34 0)
-			(hide yes)
+			(at 63.5 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3294,13 +2462,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "8267b550-16dc-5d12-bfa7-190e973443fa")
+			(uuid "0cdf5d8f-0d0f-5435-963c-c487ee3c239d")
 		)
 		(instances
 			(project "OSO-SWAT-B1-jig"
 				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "J4")
+					(reference "J23")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "MODE"
+		(shape passive)
+		(at 58.42 91.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2b063e09-5dec-52d3-a9cc-90c66b34de93")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3327,22 +2518,22 @@
 				(justify left)
 			)
 		)
-		(property "Value" "YZ227415084P-01"
+		(property "Value" "YZP0265-12060-01"
 			(at 76.2 91.44 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
 			(at 76.2 91.44 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3351,9 +2542,9 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 91.44 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3362,20 +2553,20 @@
 		)
 		(property "Description" ""
 			(at 76.2 91.44 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "C5157269"
+		(property "LCSC Part" "C5157236"
 			(at 76.2 91.44 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3384,9 +2575,9 @@
 		)
 		(property "Jig" "managed"
 			(at 76.2 91.44 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3405,9 +2596,32 @@
 			)
 		)
 	)
+	(global_label "MODE"
+		(shape passive)
+		(at 76.2 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3125a3d7-ef86-57a8-af6e-892e273693c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 76.2 38.1 0)
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3415,9 +2629,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fb8cc833-1136-5a5c-9ca1-3028cc6dbdae")
-		(property "Reference" "TP2"
-			(at 78.105 34.798 0)
+		(uuid "661e99f2-59d1-5247-84ea-5297232b61b7")
+		(property "Reference" "J24"
+			(at 66.04 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3427,22 +2641,22 @@
 				(justify left)
 			)
 		)
-		(property "Value" "YZ227415084P-01"
-			(at 76.2 38.1 0)
-			(hide yes)
+		(property "Value" "TP10/ALARM"
+			(at 63.5 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "pogo:SMD_BD2.0-D0.6"
-			(at 76.2 38.1 0)
-			(hide yes)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3450,10 +2664,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 38.1 0)
-			(hide yes)
+			(at 63.5 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3461,32 +2675,21 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 38.1 0)
-			(hide yes)
+			(at 63.5 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part" "C5157269"
-			(at 76.2 38.1 0)
-			(hide yes)
+		(property "Jig" "header"
+			(at 63.5 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Jig" "managed"
-			(at 76.2 38.1 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3494,15 +2697,1048 @@
 			)
 		)
 		(pin "1"
-			(uuid "70b373b9-f3e2-5cd8-8836-3f103d877822")
+			(uuid "068b39c8-c1d2-5ca3-9723-19318cf4d8e8")
 		)
 		(instances
 			(project "OSO-SWAT-B1-jig"
 				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
-					(reference "TP2")
+					(reference "J24")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(global_label "ALARM"
+		(shape passive)
+		(at 58.42 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3aabc271-4930-5d30-bd4a-0b02661243cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9517b424-cb6b-5d83-a1b8-b5927341506f")
+		(property "Reference" "TP10"
+			(at 78.105 95.758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f7cf174-a9fa-5a81-ab03-766ef9127b3b")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "ALARM"
+		(shape passive)
+		(at 76.2 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4ebe6a73-d176-517b-8ae2-e2f327d3ddf6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf35b4b2-b7eb-5219-828c-fd6bce4957f7")
+		(property "Reference" "J25"
+			(at 66.04 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP11/~{RESET}"
+			(at 63.5 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 63.5 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f4a7011-5f53-5597-88af-821d45f0d8bf")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "~{RESET}"
+		(shape passive)
+		(at 58.42 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7fca507a-3e4c-5cb7-8da3-072447e23e9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a1e812f-3978-5782-b599-ff2484494ca3")
+		(property "Reference" "TP11"
+			(at 78.105 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96229cb7-3836-5400-a339-6385764bb095")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "~{RESET}"
+		(shape passive)
+		(at 76.2 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bacd4791-fdc7-5bf3-8a86-6882e0cb070e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 63.5 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "764dc579-9472-5b89-8cb1-d06d7c8e631c")
+		(property "Reference" "J26"
+			(at 66.04 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP12/BUZZER"
+			(at 63.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 63.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "header"
+			(at 63.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3999b26-d485-5609-a5d1-115d2c2ccd57")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "J26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "BUZZER"
+		(shape passive)
+		(at 58.42 114.3 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2a878205-139e-5235-9f10-367eebe06d18")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c96a8ca-2311-5201-877d-f786c8e536bf")
+		(property "Reference" "TP12"
+			(at 78.105 110.998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "YZP0265-12060-01"
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pogo:CONN-TH_YZP0265-12060-01"
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5157236"
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cf808e4-2056-57fe-ab8d-cbed58f4b4ff")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "BUZZER"
+		(shape passive)
+		(at 76.2 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1201cb32-a96f-5028-b646-39f85f88bdfe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 63.5 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d83f72ad-b1af-5ff8-aaea-eb8e767ad6b2")
+		(property "Reference" "N1"
+			(at 66.04 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMTSO-M3-1.5ET"
+			(at 63.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "jig:SMTSO-M3-1.5ET"
+			(at 63.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2915632"
+			(at 63.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 63.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02e729e8-561a-515a-846d-2b267e9fd708")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "N1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 63.5 132.08)
+		(uuid "ee0405ce-7d33-5033-98d5-dee520ca9c97")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 78.74 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "635848d1-67a4-5ff0-8b1d-4594a287265f")
+		(property "Reference" "N2"
+			(at 81.28 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMTSO-M3-1.5ET"
+			(at 78.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "jig:SMTSO-M3-1.5ET"
+			(at 78.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2915632"
+			(at 78.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 78.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d9c11d2-61bd-5835-9a83-0d22643ec1ca")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "N2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 78.74 132.08)
+		(uuid "66471b1c-17d7-54f5-8e09-0ad892a909a1")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 93.98 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a421cc1-3b42-52f1-9b4a-50263bf3286b")
+		(property "Reference" "N3"
+			(at 96.52 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMTSO-M3-1.5ET"
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "jig:SMTSO-M3-1.5ET"
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2915632"
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "038480c9-afe6-56c8-a226-3b00f84b5a1a")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "N3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 93.98 132.08)
+		(uuid "e96b3216-ebf9-5c07-8af7-bf7783c30def")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 109.22 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ac0888e-5fa8-5d5e-9686-76e0b1b786a9")
+		(property "Reference" "N4"
+			(at 111.76 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMTSO-M3-1.5ET"
+			(at 109.22 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "jig:SMTSO-M3-1.5ET"
+			(at 109.22 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2915632"
+			(at 109.22 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Jig" "managed"
+			(at 109.22 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1cebad5e-cd88-5e7d-a9c6-b26bd087b099")
+		)
+		(instances
+			(project "OSO-SWAT-B1-jig"
+				(path "/fe33f90d-92d4-503a-b987-4a1d6a49453e/524ee46d-6db7-585a-a61c-54209fc0a8e6"
+					(reference "N4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 109.22 132.08)
+		(uuid "f5a1aed9-ddb8-594a-90d8-623500325797")
+	)
+	(embedded_fonts no)
 )
