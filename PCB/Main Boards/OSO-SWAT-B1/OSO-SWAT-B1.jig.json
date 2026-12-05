@@ -2,7 +2,7 @@
   "schema": 1,
   "pcb": "OSO-SWAT-B1.kicad_pcb",
   "side": "F",
-  "pin": "auto",
+  "pin": "C5157236",
   "not_fitted": [],
   "test_points": {
     "a7582384-0cd5-4bbe-bcfb-018c82936021": {
@@ -92,6 +92,14 @@
       "y": 13.32,
       "use": true,
       "label": "~{RESET}"
+    },
+    "3099fb9c-3f6b-4168-a9bc-facb3579708b": {
+      "ref": "TP12",
+      "net": "/BUZZER",
+      "x": 8.9241,
+      "y": 23.9856,
+      "use": true,
+      "label": "BUZZER"
     }
   },
   "smtso": null,
