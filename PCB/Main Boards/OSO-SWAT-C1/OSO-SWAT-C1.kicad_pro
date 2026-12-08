@@ -688,14 +688,20 @@
           "label": "Description",
           "name": "Description",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
         }
       ],
-      "filter_string": "",
+      "filter_string": "R*",
       "group_symbols": true,
       "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -755,7 +761,7 @@
         "uuid": "3048f5e8-34bb-46da-8fa5-8c5aad2586f2"
       }
     ],
-    "used_designators": "TP2-6",
+    "used_designators": "#U$10,C4,C10,D3,TP2-7,U3",
     "variants": []
   },
   "sheets": [
