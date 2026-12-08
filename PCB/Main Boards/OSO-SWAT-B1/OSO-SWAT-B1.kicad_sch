@@ -9156,7 +9156,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "SCHOTTKY"
+		(property "Value" "RB751V-40X"
 			(at 187.96 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9199,7 +9199,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2972951"
+		(property "LCSC Part" "C5307985"
 			(at 190.5 30.48 0)
 			(hide yes)
 			(show_name no)
