@@ -1882,7 +1882,7 @@
 				)
 			)
 		)
-		(property "Value" "TestPoint_Pad_D1.0mm"
+		(property "Value" "TestPoint"
 			(at 0 1.55 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1907,7 +1907,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1918,6 +1918,15 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(path "/4e39cdd8-917b-4af8-a8fb-5d20ba684bb6")
+		(sheetname "/")
+		(sheetfile "OSO-SWAT-B1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
