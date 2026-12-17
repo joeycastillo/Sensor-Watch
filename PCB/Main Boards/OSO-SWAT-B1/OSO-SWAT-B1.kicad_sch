@@ -8167,10 +8167,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "22c9d77a-7a85-4a97-bc40-30cda4c12c4a")
 		(property "Reference" "SW0"
 			(at 93.98 78.74 0)
