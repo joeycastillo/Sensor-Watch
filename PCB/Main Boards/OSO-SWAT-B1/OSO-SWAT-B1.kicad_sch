@@ -6,8 +6,8 @@
 	(paper "USLetter")
 	(title_block
 		(title "OSO-SWAT-B1")
-		(date "2023-07-04")
-		(rev "03")
+		(date "2026-12-17")
+		(rev "04")
 		(company "Oddly Specific Objects")
 	)
 	(lib_symbols

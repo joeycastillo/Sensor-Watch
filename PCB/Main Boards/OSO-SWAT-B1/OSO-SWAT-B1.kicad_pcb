@@ -9,8 +9,8 @@
 	(paper "USLetter")
 	(title_block
 		(title "OSO-SWAT-B1")
-		(date "2023-07-04")
-		(rev "03")
+		(date "2026-12-17")
+		(rev "04")
 		(company "Oddly Specific Objects")
 	)
 	(layers
@@ -8997,6 +8997,17 @@
 			(uuid "f7777d34-2e29-4f05-bd53-408a1eaab203")
 		)
 		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Fiducial:Fiducial_0.75mm_Mask1.5mm"
 		(layer "F.Cu")
