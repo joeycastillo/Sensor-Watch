@@ -344,6 +344,18 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9f208f7c-1538-45b9-8b15-7458a8c376a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9420724f-3c03-430e-bc12-1b11e0a3a099")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -527,6 +539,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "831fe1d5-5852-43a2-a2e3-e66d89e2d59a")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -718,6 +742,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0402CG220J500NT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a690d400-2287-4026-bce0-89438b67e693")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1041,6 +1077,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7094ddc5-6e1b-4139-95ce-dad37967297a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1c96056b-0521-444b-a34b-0f032e75563f")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -1268,6 +1316,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c865c414-ea3b-490a-a90d-abb7efe7b77a")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1507,6 +1567,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "172d00b4-6163-4e6e-950e-dd6c751c6d15")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1888,6 +1960,18 @@
 				)
 			)
 		)
+		(property "MPN" "FH19C-9S-0.5SH_10"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a140705b-8e85-400b-b75a-7b434ed4408e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5df8d9d1-9661-4c83-9bc2-b80f4ae60c0b")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -2230,6 +2314,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RT0402BRD0710KL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c6ecc577-9cc8-4ddf-bf6d-8f701a652bdb")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2677,6 +2773,18 @@
 				)
 			)
 		)
+		(property "MPN" "0402CG220J500NT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2a6d93c5-5403-42dd-95ae-acd460b9b330")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/27928658-5da1-4f78-b53a-b5b288266cd5")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -3016,6 +3124,18 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8f9a5404-9ead-4c0a-87d7-b148391d374b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/811eb3a5-0a0e-4d3d-817f-0ea28a0a5249")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -3283,6 +3403,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ATSAML22J18A-MUT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3e09a616-d893-4dc6-b500-1e4207f497b1")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4877,7 +5009,7 @@
 				)
 			)
 		)
-		(property "Value" "RB751V-40X"
+		(property "Value" "RB751V-40"
 			(at 0.1 1.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4928,7 +5060,7 @@
 				)
 			)
 		)
-		(property "MPN" "RB751V-40X"
+		(property "MPN" "RB751V-40_R1_00001"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4941,15 +5073,14 @@
 				)
 			)
 		)
-		(property "Notes" "Rev 7: Chinese alt for RB751V-40R100001"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
+		(property "Manufacturer" "PanJit"
+			(at 0 0 0)
+			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c66729ee-3094-412c-b840-52d0621dfc8b")
+			(uuid "02a88ec1-0ad4-4513-98f1-3f79a593b040")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5250,7 +5381,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "MPN" "NCU18XH103F60RB"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5506,6 +5637,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "57e51105-42ef-4528-a789-cfc98eccb676")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5885,6 +6028,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3f2fd614-34f9-4348-bee3-ea94cbec8736")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/800a1732-4f70-4244-bc05-73926cb5e2ce")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -6120,6 +6275,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5e14575b-1792-4da4-974c-bfa99e14872b")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8935,6 +9102,18 @@
 				)
 			)
 		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "284173aa-ab95-4eaf-8b3e-513f5bcf6369")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1ad450a1-1bc3-4ee2-9018-de450b40f1be")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -9050,7 +9229,7 @@
 				)
 			)
 		)
-		(property "Value" "B19H1PT--H9C000214U1930"
+		(property "Value" "B19H1PT-H9C000214U1930"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9343,6 +9522,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "327d6ba9-58b9-462a-bbcd-7ddd40fc6e67")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9737,6 +9928,18 @@
 				)
 			)
 		)
+		(property "MPN" "TLV70033DSER"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0a659fd2-08bb-41e0-9e72-58c33a594cb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "WSON*")
 		(path "/3685e66f-bf9c-4859-b6e2-b4f4db32f725")
 		(sheetname "/")
@@ -10034,6 +10237,18 @@
 				)
 			)
 		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "520a2c4a-063e-45bb-8d9f-cc297e2641d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1050a4b5-88c4-4068-ab0b-d9b191a3a97f")
 		(sheetname "/")
 		(sheetfile "OSO-SWAT-C1.kicad_sch")
@@ -10209,6 +10424,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "QBLP655-RGB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3e0e9111-64f5-4095-ae08-2cc8889b5888")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10412,6 +10639,18 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8da1bf7d-1d93-4140-a57a-3f0d6175fbf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/38f16dd2-df36-4fc6-b60f-5955dbb7ecce")
 		(sheetname "/")
@@ -10578,7 +10817,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1TS026A-1400-0550-CT"
+		(property "Value" "1TS026A-1000-0550-CT"
 			(at 0 -4.375 90)
 			(layer "B.Fab")
 			(uuid "158d4885-0e18-4d39-97a2-591bd8cc301a")
@@ -10622,11 +10861,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C5185477"
+		(property "LCSC" "C913778"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -10640,18 +10880,27 @@
 				(justify mirror)
 			)
 		)
-		(property "Notes" "Alt. of EVP-BB1AAB000"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
+		(property "MPN" "1TS026A-1000-0550-CT"
+			(at 0 0 0)
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "6be27f22-cbd8-4588-afc3-50e2aaf9e19d")
+			(uuid "5bf372ef-9023-40c7-b2ae-131a391fa8c8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "HYP (Hongyuan Precision)"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "48787547-4acc-4181-84e8-2101566513db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/c9a937a4-7cab-458f-91ae-3adbd056ab8f")
@@ -10888,6 +11137,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "RE1C002UNTCL"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f3241bed-357f-4c91-b841-75cf782040c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c879bb33-a8de-4e87-a76f-22df30817dfb")

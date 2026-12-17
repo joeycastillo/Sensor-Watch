@@ -12343,7 +12343,7 @@
 				)
 			)
 		)
-		(property "MPN" "TLV70033"
+		(property "MPN" "TLV70033DSER"
 			(at 165.1 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12824,7 +12824,7 @@
 				)
 			)
 		)
-		(property "Value" "RB751V-40X"
+		(property "Value" "RB751V-40"
 			(at 190.8175 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12878,7 +12878,7 @@
 				)
 			)
 		)
-		(property "MPN" "RB751V-40X"
+		(property "MPN" "RB751V-40_R1_00001"
 			(at 190.5 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12889,7 +12889,7 @@
 				)
 			)
 		)
-		(property "Notes" "Rev 7: Chinese alt for RB751V-40R100001"
+		(property "Manufacturer" "PanJit"
 			(at 190.5 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17512,7 +17512,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "1TS026A-1400-0550-CT"
+		(property "Value" "1TS026A-1000-0550-CT"
 			(at 39.37 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17556,7 +17556,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5185477"
+		(property "LCSC" "C913778"
 			(at 41.91 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17567,7 +17567,7 @@
 				)
 			)
 		)
-		(property "Notes" "Alt. of EVP-BB1AAB000"
+		(property "MPN" "1TS026A-1000-0550-CT"
 			(at 41.91 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17578,7 +17578,7 @@
 				)
 			)
 		)
-		(property "MPN" "1TS026A-1400-0550-CT"
+		(property "Manufacturer" "HYP (Hongyuan Precision)"
 			(at 41.91 87.63 0)
 			(hide yes)
 			(show_name no)
