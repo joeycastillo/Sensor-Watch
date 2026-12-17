@@ -9151,6 +9151,178 @@
 		)
 		(embedded_fonts no)
 	)
+	(footprint "OSO-SWAT-A1-05:BUZZER_CONTACT_PO-240907"
+		(layer "B.Cu")
+		(uuid "2077bf49-75a6-43ba-b46d-8900d4d6cf2b")
+		(at 8.9241 23.9856)
+		(property "Reference" "J1"
+			(at 3 1.3 180)
+			(layer "B.Fab")
+			(uuid "191dade2-07d0-4081-bcb3-4ffc34495b25")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "BUZZER_CONTACT"
+			(at 3 -2.3 180)
+			(layer "B.Fab")
+			(uuid "1b181ebe-81d9-4cbe-914c-29c4c031d2a3")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ba9d6412-4f6e-4f4a-a17d-508390ed1345")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c8a3cd10-e310-47ed-8f59-26d7d0a544ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "PO-240907"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a1b9e050-cc30-404b-afc9-9406b6539bbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Custom"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c87cba17-bd13-4868-8a91-02ac5ce5c150")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/ea4e6dbb-7430-4efa-9176-fe7e99d4210b")
+		(sheetname "/")
+		(sheetfile "OSO-SWAT-B1.kicad_sch")
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.75 0.825)
+			(end 6.8 -1.875)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "980ac48a-f87a-4b58-87a9-25a3e89e2d6a")
+		)
+		(fp_rect
+			(start -0.5 0.575)
+			(end 4.18 -0.775)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "eed19e8d-7bee-4335-9bb2-08ed9b1a7901")
+		)
+		(fp_rect
+			(start 1.85 -0.825)
+			(end 6.546 -1.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "0dfb0699-8326-435d-94af-ea2bb34ee3bc")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.3 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "9dfdbff7-8adb-401d-bad1-85b78bb1324f")
+		)
+		(fp_circle
+			(center 3.805 0.075)
+			(end 4.105 0.075)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "abea2436-5fd2-45bc-92c0-c0c4ef53fb48")
+		)
+		(fp_circle
+			(center 6.146 -1.225)
+			(end 6.546 -1.225)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "fe541f64-6b8a-48f8-8de3-d68381eb7bbb")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3 -0.1 180)
+			(layer "B.Fab")
+			(uuid "76f95e30-8369-4983-83ae-12ba34574135")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+				(justify mirror)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/OSO-SWAT-B1.3dshapes/contact_adjusted_angle.step"
+			(offset
+				(xyz -0.35 -1.625 0.15)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "OSO-SWAT-A1-05:OSO_BEAR_250X360MIL_1000DPI"
 		(layer "B.Cu")
 		(uuid "4393b613-6bd3-47f4-a5ba-a3b440662d94")
