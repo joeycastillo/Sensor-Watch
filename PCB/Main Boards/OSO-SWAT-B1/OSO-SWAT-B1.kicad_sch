@@ -9252,7 +9252,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "RB751V-40X"
+		(property "Value" "RB751V-40"
 			(at 187.96 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9296,6 +9296,28 @@
 			)
 		)
 		(property "LCSC Part" "C5307985"
+			(at 190.5 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RB751V-40_R1_00001"
+			(at 190.5 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PanJit"
 			(at 190.5 30.48 0)
 			(hide yes)
 			(show_name no)

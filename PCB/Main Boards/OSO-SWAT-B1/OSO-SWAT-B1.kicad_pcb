@@ -343,7 +343,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SCHOTTKY"
+		(property "Value" "RB751V-40"
 			(at -2.1 1.7 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -378,12 +378,38 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2972951"
+		(property "LCSC Part" "C5307985"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6ec6e6b8-ea28-4b1d-8d3a-6ecf31d2f83b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RB751V-40_R1_00001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27236bcb-973e-46cf-b5ed-a6872a9d82e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "PanJit"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c94ce4e-dfac-4238-a7f6-4546d2094a00")
 			(effects
 				(font
 					(size 1 1)
