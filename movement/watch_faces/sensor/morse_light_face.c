@@ -68,11 +68,11 @@ static void update_display(morse_light_state_t *state) {
         return;
     }
     /* Top row: current pattern. Main row: last six decoded chars. */
-    sprintf(buf, "%-4s      ", state->elements);
+    sprintf(buf, "%.4s      ", state->elements);
     watch_display_string(buf, 0);
     size_t len = strlen(state->text);
     const char *tail = len > 6 ? state->text + len - 6 : state->text;
-    sprintf(buf, "    %-6s", tail);
+    sprintf(buf, "    %.6s", tail);
     watch_display_string(buf, 0);
 }
 
@@ -161,9 +161,9 @@ bool morse_light_face_loop(movement_event_t event, movement_settings_t *settings
             if (state->light_on) {
                 if (state->pulse_ticks < 0xFFFF) state->pulse_ticks++;
                 if (state->show_raw) update_display(state);
-            } else if (state->element_count > 0) {
+            } else if (state->element_count > 0 || (state->text[0] != '\0' && !state->space_pending)) {
                 state->gap_ticks++;
-                if (state->gap_ticks == CHAR_GAP_TICKS) {
+                if (state->element_count > 0 && state->gap_ticks == CHAR_GAP_TICKS) {
                     finish_character(state);
                     update_display(state);
                 } else if (state->gap_ticks == WORD_GAP_TICKS) {
