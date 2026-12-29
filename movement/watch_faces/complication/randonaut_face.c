@@ -320,6 +320,7 @@ static void _generate_blindspot(randonaut_state_t *state) {
     uint16_t radius = state->radius;
 
     const double random_distance  = radius * sqrt( (double)state->entropy / INT32_MAX ) / 1000.0;
+    _get_entropy(state); // the bearing needs its own random number, independent of the distance
     const double random_bearing = 2.0 * PI * (double)state->entropy / INT32_MAX;
 
     const double phi = lat * PI / 180;
